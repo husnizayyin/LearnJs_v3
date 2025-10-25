@@ -17,7 +17,7 @@ export default function App(){
         </main>
 
         <footer className="mt-10 text-center text-sm opacity-70">
-          Built with ❤️ using Tailwind and DaisyUI
+          2025 - Husni Zayyin A 🔥
         </footer>
       </div>
     </div>
