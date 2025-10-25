@@ -22,7 +22,7 @@ services:
     depends_on:
       - mysql
     ports:
-      - "5001:5000"  # port host:container
+      - "5001:5000"  
     environment:
       - NODE_ENV=development
     volumes:
